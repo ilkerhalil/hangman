@@ -36,7 +36,7 @@ A simple console-based Hangman game written in C.
 1. Ensure you have a C compiler installed on your system (e.g., GCC).
 2. Open a terminal and navigate to the project directory:
    ```sh
-   cd /home/ilker/projects/first-projects
+   cd hangman
    ```
 3. Compile the test program using the following command:
    ```sh
